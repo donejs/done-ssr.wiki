@@ -30,3 +30,12 @@ The main must either export a **createState** function which receives a request 
 Render can do whatever is needed to render the application and insert the result into the document. You can manipulate the `document.head` to insert a title, mount your app to a particular element in the body, or anything else. 
 
 render doesn't have a return value, can-ssr will know when the app is finished rendering and will serialize the entire document into a string.
+
+# Examples
+
+The tests contain several example projects:
+
+* A DoneJS app [using done-autorender](https://github.com/canjs/can-ssr/tree/minor/test/tests/progressive)
+* A DoneJS app using a [plain JavaScript](https://github.com/canjs/can-ssr/tree/minor/test/tests/plain) file for its main
+* A [jQuery](https://github.com/canjs/can-ssr/tree/minor/test/tests/jquery) app
+* A [React](https://github.com/canjs/can-ssr/tree/minor/test/tests/react) app
