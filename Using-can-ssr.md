@@ -3,7 +3,7 @@
 ### main.js
 import initApp from './init';
 
-```
+```js
 export function createState(request) {
   return { 
     page: request.url.split("/").pop()
