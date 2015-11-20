@@ -21,8 +21,12 @@ export function render(document, state) {
 
 ## createState
 
-The main must export a function **createState** which receives a request object and returns a state object. What type of object depends on the framework you are using, but this is an object that represents the application state for a given url.
+The main must either export a **createState** function which receives a request object and returns a state object. What type of object depends on the framework you are using, but this is an object that represents the application state for a given url.
 
 ## render
 
 **render** is a function that receives a document (which looks just like `window.document` and the `state` object created in **createState**.
+
+Render can do whatever is needed to render the application and insert the result into the document. You can manipulate the `document.head` to insert a title, mount your app to a particular element in the body, or anything else. 
+
+render doesn't have a return value, can-ssr will know when the app is finished rendering and will serialize the entire document into a string.
