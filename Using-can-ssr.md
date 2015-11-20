@@ -7,7 +7,7 @@ import initApp from './init';
 export function createState(request) {
   return { 
     page: request.url.split("/").pop()
-  }
+  };
 }
 
 export function render(document, state) {
@@ -18,3 +18,11 @@ export function render(document, state) {
   document.body.appendChild(initApp(state));
 }
 ```
+
+## createState
+
+The main must export a function **createState** which receives a request object and returns a state object. What type of object depends on the framework you are using, but this is an object that represents the application state for a given url.
+
+## render
+
+**render** is a function that receives a document (which looks just like `window.document` and the `state` object created in **createState**.
