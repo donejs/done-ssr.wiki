@@ -1,4 +1,4 @@
-can-ssr provides a plugins API so that third party modules can be run in SSR before the application is loaded. These plugins might do things like extend the Loader or wrap a specific module's code for various effects.
+**can-ssr** provides a plugins API so that third party modules can be run in SSR before the application is loaded. These plugins might do things like extend the Loader or wrap a specific module's code for various effects.
 
 To use a plugin provide it by name in ssr options:
 
