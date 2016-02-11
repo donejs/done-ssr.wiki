@@ -35,7 +35,7 @@ render doesn't have a return value, can-ssr will know when the app is finished r
 
 The tests contain several example projects:
 
-* A DoneJS app [using done-autorender](https://github.com/canjs/can-ssr/tree/minor/test/tests/progressive)
-* A DoneJS app using a [plain JavaScript](https://github.com/canjs/can-ssr/tree/minor/test/tests/plain) file for its main
-* A [jQuery](https://github.com/canjs/can-ssr/tree/minor/test/tests/jquery) app
-* A [React](https://github.com/canjs/can-ssr/tree/minor/test/tests/react) app
+* A DoneJS app [using done-autorender](https://github.com/canjs/can-ssr/tree/master/test/tests/progressive)
+* A DoneJS app using a [plain JavaScript](https://github.com/canjs/can-ssr/tree/master/test/tests/plain) file for its main
+* A [jQuery](https://github.com/canjs/can-ssr/tree/master/test/tests/jquery) app
+* A [React](https://github.com/canjs/can-ssr/tree/master/test/tests/react) app
